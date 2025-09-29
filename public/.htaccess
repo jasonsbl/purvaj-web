@@ -1,0 +1,13 @@
+# SPA routing for Vite + React under subfolder /purvaj-landingpage/
+RewriteEngine On
+
+# Adjust the base to your subfolder
+RewriteBase /purvaj-landingpage/
+
+# Serve existing files/directories directly
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Fallback all other requests to index.html for client-side routing
+RewriteRule ^ index.html [L]

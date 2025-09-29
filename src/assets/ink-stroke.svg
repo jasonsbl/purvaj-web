@@ -1,0 +1,9 @@
+<svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+  <path d="M10 40 Q50 20, 100 35 Q150 50, 190 30" 
+        stroke="#E67627" 
+        stroke-width="8" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" 
+        fill="none"
+        opacity="0.85"/>
+</svg>
